@@ -1188,3 +1188,51 @@
 .phone-strip .shot {
   flex: 0 0 150px;
 }
+
+/* Placeholder shown instead of a screenshot until there is permission to publish it */
+.shot-soon {
+  display: flex;
+  flex-direction: column;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.shot-soon-bar {
+  display: flex;
+  gap: 5px;
+  padding: 8px 10px;
+  background-color: var(--surface-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.shot-soon-bar i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--border);
+}
+
+.shot-soon-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 8px;
+  font-size: 14px;
+  text-align: center;
+  color: var(--muted);
+}
+
+.shot-soon-body svg {
+  width: 32px;
+  height: 32px;
+}
+
+.phone-strip .shot-soon {
+  aspect-ratio: 9 / 18;
+}
